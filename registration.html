@@ -1,0 +1,214 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    
+    <title>Registration | Student Internship Portal</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>Student & Internship Management Portal</h1>
+        <p>Register for Your Preferred Internship</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a> |
+        <a href="about.html">About Us</a> |
+        <a href="internship.html">Internships</a> |
+        <a href="registration.html">Registration</a> |
+        <a href="student-dashboard.html">Dashboard</a> |
+        <a href="attendance.html">Attendance</a> |
+        <a href="gallery.html">Gallery</a> |
+        <a href="faq.html">FAQ</a> |
+        <a href="contact.html">Contact</a> |
+        <a href="html-reference.html">HTML Reference</a>
+    </nav>
+
+    <main>
+
+        <section>
+            <h2>Student Registration Form</h2>
+
+            <p>
+                Fill in the following details to apply for an internship.
+                Fields marked with * are required.
+            </p>
+
+            <form action="#" method="post">
+
+                <fieldset>
+                    <legend>Personal Information</legend>
+
+                    <label for="fullname">Full Name: *</label>
+                    <input type="text" id="fullname" name="fullname"
+                        placeholder="Enter your full name" required>
+                    <br><br>
+
+                    <label for="email">Email Address: *</label>
+                    <input type="email" id="email" name="email"
+                        placeholder="Enter your email" required>
+                    <br><br>
+
+                    <label for="phone">Mobile Number: *</label>
+                    <input type="tel" id="phone" name="phone"
+                        placeholder="Enter your mobile number"
+                        required>
+                    <br><br>
+
+                    <label for="dob">Date of Birth:</label>
+                    <input type="date" id="dob" name="dob">
+                    <br><br>
+
+                    <label>Gender:</label>
+
+                    <input type="radio" id="male" name="gender" value="Male">
+                    <label for="male">Male</label>
+
+                    <input type="radio" id="female" name="gender" value="Female">
+                    <label for="female">Female</label>
+
+                    <input type="radio" id="other" name="gender" value="Other">
+                    <label for="other">Other</label>
+
+                </fieldset>
+
+                <br>
+
+                <fieldset>
+                    <legend>Educational Information</legend>
+
+                    <label for="college">College Name:</label>
+                    <input type="text" id="college" name="college"
+                        placeholder="Enter your college name">
+                    <br><br>
+
+                    <label for="course">Course:</label>
+
+                    <select id="course" name="course">
+                        <option value="">Select your course</option>
+                        <option value="BE">BE</option>
+                        <option value="BTech">B.Tech</option>
+                        <option value="BCA">BCA</option>
+                        <option value="BSc">B.Sc</option>
+                        <option value="MCA">MCA</option>
+                    </select>
+
+                    <br><br>
+
+                    <label for="branch">Branch:</label>
+                    <input type="text" id="branch" name="branch"
+                        placeholder="Enter your branch">
+                    <br><br>
+
+                    <label for="year">Current Year:</label>
+
+                    <select id="year" name="year">
+                        <option value="">Select year</option>
+                        <option value="First Year">First Year</option>
+                        <option value="Second Year">Second Year</option>
+                        <option value="Third Year">Third Year</option>
+                        <option value="Final Year">Final Year</option>
+                    </select>
+
+                </fieldset>
+
+                <br>
+
+                <fieldset>
+                    <legend>Internship Information</legend>
+
+                    <label for="domain">Choose Internship Domain: *</label>
+
+                    <select id="domain" name="domain" required>
+                        <option value="">Select Internship</option>
+                        <option value="Web Development">Web Development</option>
+                        <option value="Java Development">Java Development</option>
+                        <option value="Data Science">Data Science</option>
+                        <option value="Artificial Intelligence">Artificial Intelligence</option>
+                    </select>
+
+                    <br><br>
+
+                    <label for="mode">Internship Mode:</label>
+
+                    <select id="mode" name="mode">
+                        <option value="">Select Mode</option>
+                        <option value="Online">Online</option>
+                        <option value="Offline">Offline</option>
+                        <option value="Hybrid">Hybrid</option>
+                    </select>
+
+                    <br><br>
+
+                    <label for="resume">Upload Resume:</label>
+                    <input type="file" id="resume" name="resume"
+                        accept=".pdf,.doc,.docx">
+
+                </fieldset>
+
+                <br>
+
+                <fieldset>
+                    <legend>Additional Information</legend>
+
+                    <label for="skills">Your Skills:</label>
+                    <textarea id="skills" name="skills" rows="4" cols="40"
+                        placeholder="Enter your technical skills"></textarea>
+
+                    <br><br>
+
+                    <input type="checkbox" id="terms" name="terms" required>
+                    <label for="terms">
+                        I agree to the terms and conditions. *
+                    </label>
+
+                </fieldset>
+
+                <br>
+
+                <input type="submit" value="Submit Registration">
+                <input type="reset" value="Reset Form">
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p> 2026 Student & Internship Management Portal</p>
+        <p>Email: support@studentportal.com</p>
+        <p><a href="index.html">Back to Home</a></p>
+    </footer>
+
+</body>
+</html>
+<!-- 
+
+1)<form action="#" method="post">
+What does action="#" mean?
+- action specifies where to send the form data. 
+ 
+It tells the browser which HTTP method to use.
+- method="get" → Sends data through the URL.
+- method="post" → Sends data in the request body.
+SS: The method attribute decides how the browser sends form data to the server.
+- GET → Retrieves data.
+- POST → Sends data to the server.
+POST does not automatically encrypt data. Use HTTPS to protect data during transmission.
+
+2)- <fieldset> → Groups related form fields together inside a box.
+- <legend> → Gives a heading or title to that group
+
+3)The accept attribute specifies which file types the user is allowed to select.
+accept restricts the file types shown in the file picker. It is only a selection hint, not a security check.
+
+4)  REMEMBER THIS 2 ATTRIBUTES CREATE BUTTON IF WE WRITE SUBMIT AND RESET IN THERY INPUT TYPE 
+
+ <input type="submit" value="Submit Registration">
+                <input type="reset" value="Reset Form">
+-->

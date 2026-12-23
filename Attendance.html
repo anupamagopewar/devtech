@@ -1,0 +1,186 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Student Internship Attendance">
+
+    <title>Attendance | Student Internship Portal</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>Student & Internship Management Portal</h1>
+        <h2>Attendance Management</h2>
+        <p>Track your internship attendance</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a> |
+        <a href="about.html">About Us</a> |
+        <a href="internship.html">Internships</a> |
+        <a href="registration.html">Registration</a> |
+        <a href="student-dashboard.html">Dashboard</a> |
+        <a href="attendance.html">Attendance</a> |
+        <a href="gallery.html">Gallery</a> |
+        <a href="faq.html">FAQ</a> |
+        <a href="contact.html">Contact</a> |
+        <a href="html-reference.html">HTML Reference</a>
+    </nav>
+
+    <main>
+
+        <section>
+            <h2>Attendance Summary</h2>
+
+            <table border="1" cellpadding="8">
+                <tr>
+                    <th>Total Working Days</th>
+                    <th>Present</th>
+                    <th>Absent</th>
+                    <th>Attendance Percentage</th>
+                </tr>
+
+                <tr>
+                    <td>30</td>
+                    <td>25</td>
+                    <td>5</td>
+                    <td>83.33%</td>
+                </tr>
+            </table>
+        </section>
+
+        <section>
+            <h2>Daily Attendance Records</h2>
+
+            <table border="1" cellpadding="8">
+                <caption>Monthly Attendance Report</caption>
+
+                <tr>
+                    <th>Date</th>
+                    <th>Day</th>
+                    <th>Check-in Time</th>
+                    <th>Check-out Time</th>
+                    <th>Status</th>
+                </tr>
+
+                <tr>
+                    <td>01-12-2026</td>
+                    <td>Tuesday</td>
+                    <td>09:00 AM</td>
+                    <td>05:00 PM</td>
+                    <td>Present</td>
+                </tr>
+
+                <tr>
+                    <td>02-12-2026</td>
+                    <td>Wednesday</td>
+                    <td>09:15 AM</td>
+                    <td>05:00 PM</td>
+                    <td>Present</td>
+                </tr>
+
+                <tr>
+                    <td>03-12-2026</td>
+                    <td>Thursday</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>Absent</td>
+                </tr>
+
+                <tr>
+                    <td>04-12-2026</td>
+                    <td>Friday</td>
+                    <td>09:05 AM</td>
+                    <td>05:10 PM</td>
+                    <td>Present</td>
+                </tr>
+
+                <tr>
+                    <td>05-12-2026</td>
+                    <td>Saturday</td>
+                    <td>09:00 AM</td>
+                    <td>01:00 PM</td>
+                    <td>Present</td>
+                </tr>
+            </table>
+        </section>
+
+        <section>
+            <h2>Mark Your Attendance</h2>
+
+            <form action="#" method="post">
+
+                <fieldset>
+                    <legend>Attendance Form</legend>
+
+                    <label for="studentid">Student ID:</label>
+                    <input type="text" id="studentid" name="studentid"
+                        placeholder="Enter Student ID" required>
+
+                    <br><br>
+
+                    <label for="date">Attendance Date:</label>
+                    <input type="date" id="date" name="date" required>
+
+                    <br><br>
+
+                    <label for="checkin">Check-in Time:</label>
+                    <input type="time" id="checkin" name="checkin" required>
+
+                    <br><br>
+
+                    <label for="checkout">Check-out Time:</label>
+                    <input type="time" id="checkout" name="checkout">
+
+                    <br><br>
+
+                    <label for="status">Attendance Status:</label>
+
+                    <select id="status" name="status" required>
+                        <option value="">Select Status</option>
+                        <option value="Present">Present</option>
+                        <option value="Absent">Absent</option>
+                        <option value="Leave">Leave</option>
+                    </select>
+
+                    <br><br>
+
+                    <label for="remarks">Remarks:</label>
+                    <textarea id="remarks" name="remarks" rows="3" cols="35"
+                        placeholder="Enter remarks if any"></textarea>
+
+                    <br><br>
+
+                    <input type="submit" value="Submit Attendance">
+                    <input type="reset" value="Reset">
+
+                </fieldset>
+
+            </form>
+        </section>
+
+        <section>
+            <h2>Attendance Guidelines</h2>
+
+            <ul>
+                <li>Mark your attendance regularly.</li>
+                <li>Enter the correct check-in and check-out times.</li>
+                <li>Maintain the required attendance percentage.</li>
+                <li>Contact the coordinator if you find any attendance errors.</li>
+            </ul>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Student & Internship Management Portal</p>
+        <p>Email: support@studentportal.com</p>
+        <p><a href="index.html">Back to Home</a></p>
+    </footer>
+
+</body>
+</html>
